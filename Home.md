@@ -1,5 +1,5 @@
 Pending requests:
 
-- [ ] io.js
-- [ ] meteor.js
-- [ ] mori
+- [x] io.js
+- [x] meteor.js
+- [x] mori
